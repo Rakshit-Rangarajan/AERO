@@ -25,6 +25,14 @@ npm run build
 npm audit
 ```
 
+## Built-in specialist suggestions
+
+In the Command Center, start a draft about documentation, QA automation, frontend work, or a database task. AERO can suggest a specialist before you send the message. Choose the suggestion to select that specialist.
+
+The custom model runs in the client with bundled weights. It needs no account, model download, external runtime, or network request. It only suggests an agent. Generated chat still uses the selected provider or local development adapter.
+
+The model is an English-language naïve Bayes classifier trained on 40 hand-written synthetic drafts. It skips short, unfamiliar, or ambiguous inputs when there is too little evidence. Run `node scripts/train-local-agent-model.mjs` to rebuild the weights and check the bundled smoke fixtures. These fixtures measure basic behavior on synthetic drafts. Broader accuracy remains unmeasured.
+
 ## Current scope
 
 The foundation includes persistent local sessions, role-selected chat, an audit feed, text/Markdown/JSON/CSV/PDF/DOCX extraction, document management, hybrid keyword and semantic search, retrieved knowledge context in agent replies, Langfuse agent traces, and safe creation of the standard knowledge folders. PDF upload extracts selectable text (up to 100 pages); scanned PDFs still require OCR. Authentication, multi-user security, database migrations/PostgreSQL, enterprise integrations, autonomous coding, code review, Playwright orchestration, PRs, and deployment validation are not implemented. See [the implementation status](docs/aero/IMPLEMENTATION_STATUS.md) before using the app beyond local development.
