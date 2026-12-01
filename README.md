@@ -2,7 +2,13 @@
 
 AERO is a local-first engineering workspace for working with specialist agents, searching project documents, and keeping a record of your sessions in SQLite.
 
-[Try the offline model](#try-the-offline-model) · [Run locally](#run-locally) · [Browse releases](https://github.com/Rakshit-Rangarajan/AERO/releases)
+[Watch the demo](#demo) · [Try the offline model](#try-the-offline-model) · [Run locally](#run-locally) · [Browse releases](https://github.com/Rakshit-Rangarajan/AERO/releases)
+
+## Demo
+
+[![Watch AERO suggest a specialist and search a local document](docs/aero/images/offline-suggestion.png)](docs/aero/media/aero-offline-demo.mp4?raw=true)
+
+[Watch or download the captioned MP4](docs/aero/media/aero-offline-demo.mp4?raw=true). The recording shows a documentation draft, the offline suggestion to use Calliope, and a keyword search for a sample release checklist.
 
 ## Try the offline model
 
@@ -21,6 +27,12 @@ AERO ships the classifier weights with the app. The suggestion runs on your devi
 | Inspect recent workspace activity | Activity |
 
 See [the implementation status](docs/aero/IMPLEMENTATION_STATUS.md) for the scope of the local foundation and its simulated workflows.
+
+## Screenshots
+
+| Command center | Specialist selected | Local document search |
+| --- | --- | --- |
+| [![Command center in a fresh local workspace](docs/aero/images/command-center.png)](docs/aero/images/command-center.png) | [![Calliope selected with the draft still in the composer](docs/aero/images/specialist-selected.png)](docs/aero/images/specialist-selected.png) | [![Knowledge search showing the matching line in a sample release checklist](docs/aero/images/knowledge-search.png)](docs/aero/images/knowledge-search.png) |
 
 ## Run locally
 
