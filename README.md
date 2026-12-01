@@ -1,6 +1,26 @@
 # AERO
 
-AERO is an engineering operations workspace. This repository currently contains the first runnable local foundation; the full enterprise release platform is still under phased development.
+AERO is a local-first engineering workspace for working with specialist agents, searching project documents, and keeping a record of your sessions in SQLite.
+
+[Try the offline model](#try-the-offline-model) · [Run locally](#run-locally) · [Browse releases](https://github.com/Rakshit-Rangarajan/AERO/releases)
+
+## Try the offline model
+
+1. [Start AERO locally](#run-locally) and open **Command center**.
+2. Type `Draft installation documentation and a quickstart guide.` in the composer.
+3. Select **Use Calliope** in the **Offline suggestion** row. AERO changes the selected specialist and leaves your draft ready to edit or send.
+
+![AERO Command center showing the offline suggestion to use Calliope for a documentation draft](docs/aero/images/offline-specialist.png)
+
+AERO ships the classifier weights with the app. The suggestion runs on your device without a network connection, API key, model download, or separate AI runtime. Generated replies use a configured provider or the local development adapter.
+
+| What you can try | Where to find it |
+| --- | --- |
+| Select a specialist and keep a local session history | Command center and Sessions |
+| Search uploaded project documents | Knowledge |
+| Inspect recent workspace activity | Activity |
+
+See [the implementation status](docs/aero/IMPLEMENTATION_STATUS.md) for the scope of the local foundation and its simulated workflows.
 
 ## Run locally
 
@@ -25,11 +45,7 @@ npm run build
 npm audit
 ```
 
-## Built-in specialist suggestions
-
-In the Command Center, start a draft about documentation, QA automation, frontend work, or a database task. AERO can suggest a specialist before you send the message. Choose the suggestion to select that specialist.
-
-The custom model runs in the client with bundled weights. It needs no account, model download, external runtime, or network request. It only suggests an agent. Generated chat still uses the selected provider or local development adapter.
+## How the bundled model works
 
 The model is an English-language naïve Bayes classifier trained on 40 hand-written synthetic drafts. It skips short, unfamiliar, or ambiguous inputs when there is too little evidence. Run `node scripts/train-local-agent-model.mjs` to rebuild the weights and check the bundled smoke fixtures. These fixtures measure basic behavior on synthetic drafts. Broader accuracy remains unmeasured.
 

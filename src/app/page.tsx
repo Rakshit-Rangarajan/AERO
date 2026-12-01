@@ -128,6 +128,7 @@ export default function Home() {
   const [searching, setSearching] = useState(false);
   const [activityEvents, setActivityEvents] = useState<ActivityEvent[]>([]);
   const bottom = useRef<HTMLDivElement>(null);
+  const composer = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     const onHash = () => {
@@ -740,11 +741,22 @@ nav === "Development" ? <section className="panel"><DevelopmentDashboard /></sec
       ))}
     </div>
   )}
-</div><span className="composer-hint">Selected persona is applied to each reply</span><label className="attach-button" title="Upload a document"><input type="file" accept=".txt,.md,.json,.csv,.pdf,.docx" onChange={event => void analyzeUpload(event.target.files?.[0])}/><Plus size={16}/></label></div><textarea id="composer" value={draft} onChange={event => setDraft(event.target.value)} placeholder="Ask anything about your engineering work..." rows={2} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); void sendMessage(event); } }}/>
+</div><span className="composer-hint">Selected persona is applied to each reply</span><label className="attach-button" title="Upload a document"><input type="file" accept=".txt,.md,.json,.csv,.pdf,.docx" onChange={event => void analyzeUpload(event.target.files?.[0])}/><Plus size={16}/></label></div><textarea id="composer" ref={composer} value={draft} onChange={event => setDraft(event.target.value)} placeholder="Ask anything about your engineering work..." rows={2} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); void sendMessage(event); } }}/>
             {suggestedAgent && !busy && (
-              <button type="button" className="text-link" onClick={() => setAgentId(suggestedAgent.id)}>
-                <Sparkles size={13} aria-hidden="true"/> Use suggested specialist {suggestedAgent.name}
-              </button>
+              <div className="composer-suggestion">
+                <span><Sparkles size={14} aria-hidden="true"/> Offline suggestion</span>
+                <button
+                  type="button"
+                  aria-label={`Use suggested specialist ${suggestedAgent.name}`}
+                  onClick={() => {
+                    setAgentId(suggestedAgent.id);
+                    setAgentDropdownOpen(false);
+                    composer.current?.focus();
+                  }}
+                >
+                  Use {suggestedAgent.name}
+                </button>
+              </div>
             )}
             <div className="composer-bottom"><span><kbd>↵</kbd> to send <span className="hint-gap"/><kbd>⇧ ↵</kbd> for new line</span><button type="submit" className="send-button" disabled={busy || !draft.trim()} aria-label="Send message"><Send size={15}/></button></div></form>
         </section>
