@@ -4,12 +4,13 @@ const fs = require("node:fs");
 const net = require("node:net");
 const path = require("node:path");
 
+app.setName("AERO");
 const userDataOverride = process.env.AERO_USER_DATA_DIR?.trim();
-if (userDataOverride) {
-  const directory = path.resolve(userDataOverride);
-  fs.mkdirSync(directory, { recursive: true });
-  app.setPath("userData", directory);
-}
+const userDataDirectory = userDataOverride
+  ? path.resolve(userDataOverride)
+  : path.join(app.getPath("appData"), "AERO");
+fs.mkdirSync(userDataDirectory, { recursive: true });
+app.setPath("userData", userDataDirectory);
 
 const gotLock = app.requestSingleInstanceLock();
 if (!gotLock) app.quit();
@@ -120,8 +121,6 @@ function stopServer() {
 }
 
 if (gotLock) {
-  app.setName("AERO");
-  app.setPath("userData", path.join(app.getPath("appData"), "AERO"));
   app.whenReady().then(() => createMainWindow()).catch(error => {
     dialog.showErrorBox("AERO could not start", error instanceof Error ? error.message : "The bundled AERO app could not start.");
     app.quit();
