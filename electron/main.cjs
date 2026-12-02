@@ -4,6 +4,13 @@ const fs = require("node:fs");
 const net = require("node:net");
 const path = require("node:path");
 
+const userDataOverride = process.env.AERO_USER_DATA_DIR?.trim();
+if (userDataOverride) {
+  const directory = path.resolve(userDataOverride);
+  fs.mkdirSync(directory, { recursive: true });
+  app.setPath("userData", directory);
+}
+
 const gotLock = app.requestSingleInstanceLock();
 if (!gotLock) app.quit();
 
