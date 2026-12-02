@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
 <title id="title">AERO local architecture</title><desc id="description">Electron hosts the browser UI. The browser uses the loopback Next.js API and a preview-only offline classifier. SQLite stores local data. Optional provider, Qdrant and tracing services sit outside the built-in path.</desc>
-<defs><linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#172320"/><stop offset="1" stop-color="#0f181b"/></linearGradient>
+<defs><linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#192824"/><stop offset="1" stop-color="#101a1c"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#6e9cab" stroke-opacity=".12" fill="none"/></pattern></defs>
 <style>.signal{stroke-dasharray:5 12;animation:flow 5s linear infinite}@keyframes flow{to{stroke-dashoffset:-85}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}</style>
 <rect x="1" y="1" width="958" height="358" rx="20" fill="url(#background)" stroke="#394b4b"/>

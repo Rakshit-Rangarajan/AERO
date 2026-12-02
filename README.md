@@ -4,13 +4,16 @@
 
 <h1 align="center">AERO</h1>
 
+<p align="center"><strong>Autonomous Enterprise Release &amp; Operations</strong></p>
+
 <p align="center">A local-first workspace for specialist conversations, searchable engineering documents, and a record of what happened along the way.</p>
 
 <p align="center">
   <a href="#download">Download for Windows</a> · <a href="#feature-demos">Feature demos</a> · <a href="#architecture">Architecture</a> · <a href="#run-from-source">Run from source</a>
 </p>
 
-## Download
+<a name="download"></a>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="docs/aero/readme/download-dark.png"><img src="docs/aero/readme/download-light.png" width="172" alt="Download"></picture></h2>
 
 **Windows x64 portable preview**
 
@@ -18,7 +21,8 @@
 
 Extract the whole archive and open **AERO.exe**. The ZIP includes the desktop app, Node.js runtime, and offline specialist model. The preview is built from the [bundled model branch](https://github.com/Rakshit-Rangarajan/AERO/tree/feature/bundled-agent-model). The source on `main` provides the local workspace foundation.
 
-## Feature demos
+<a name="feature-demos"></a>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="docs/aero/readme/feature-demos-dark.png"><img src="docs/aero/readme/feature-demos-light.png" width="227" alt="Feature demos"></picture></h2>
 
 Each clip shows one workflow in the Windows portable preview. The footage uses a fictional project, sample files, and the local development adapter.
 
@@ -125,7 +129,8 @@ The **Repositories**, **Integrations**, **Reviews**, **Testing**, **Releases**, 
 
 </details>
 
-## Architecture
+<a name="architecture"></a>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="docs/aero/readme/architecture-dark.png"><img src="docs/aero/readme/architecture-light.png" width="206" alt="Architecture"></picture></h2>
 
 <p align="center">
   <img src="docs/aero/readme/architecture.svg" width="960" alt="Electron runs the workspace UI and local Next.js server. The browser uses the preview classifier. SQLite stores local records. Provider calls, Qdrant and Langfuse are optional.">
@@ -249,7 +254,8 @@ flowchart TB
 
 See [implementation status](docs/aero/IMPLEMENTATION_STATUS.md) and [architecture decisions](docs/aero/DECISIONS.md) for design boundaries and planned work.
 
-## Bundled model
+<a name="bundled-model"></a>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="docs/aero/readme/bundled-model-dark.png"><img src="docs/aero/readme/bundled-model-light.png" width="246" alt="Bundled model"></picture></h2>
 
 <p align="center">
   <img src="docs/aero/readme/model-examples.svg" width="960" alt="Two doughnut charts. The dataset includes 40 training examples and 12 separate smoke cases. Database, frontend, documentation and QA automation each have 10 training examples.">

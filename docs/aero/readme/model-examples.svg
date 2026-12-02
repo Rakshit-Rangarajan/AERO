@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img" aria-labelledby="title description">
 <title id="title">Bundled classifier example distribution</title><desc id="description">40 training examples and 12 separate smoke cases. The four training categories each contain 10 examples. These charts count examples and do not show model accuracy.</desc>
-<defs><linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#172320"/><stop offset="1" stop-color="#0f181b"/></linearGradient>
+<defs><linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#192824"/><stop offset="1" stop-color="#101a1c"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#6e9cab" stroke-opacity=".12" fill="none"/></pattern></defs>
 <style>.wedge{animation:draw 1.3s ease-out both}.wedge:nth-of-type(even){animation-delay:.18s}@keyframes draw{from{opacity:.18}to{opacity:1}}@media(prefers-reduced-motion:reduce){.wedge{animation:none}}</style>
 <rect x="1" y="1" width="958" height="313" rx="20" fill="url(#background)" stroke="#394b4b"/>
