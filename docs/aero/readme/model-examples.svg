@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img" aria-labelledby="title description">
 <title id="title">Bundled classifier example distribution</title><desc id="description">40 training examples and 12 separate smoke cases. The four training categories each contain 10 examples. These charts count examples and do not show model accuracy.</desc>
-<defs><linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#111a28"/><stop offset="1" stop-color="#09131e"/></linearGradient>
+<defs><linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#172320"/><stop offset="1" stop-color="#0f181b"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#6e9cab" stroke-opacity=".12" fill="none"/></pattern></defs>
 <style>.wedge{animation:draw 1.3s ease-out both}.wedge:nth-of-type(even){animation-delay:.18s}@keyframes draw{from{opacity:.18}to{opacity:1}}@media(prefers-reduced-motion:reduce){.wedge{animation:none}}</style>
-<rect x="1" y="1" width="958" height="313" rx="20" fill="url(#background)" stroke="#324456"/>
-<text x="30" y="44" fill="#eaf5f8" font-size="30" font-weight="720" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Model examples</text>
-<text x="30" y="71" fill="#acbbcd" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Synthetic training data and smoke cases</text>
-<rect x="25" y="97" width="441" height="192" rx="14" fill="#111c29" stroke="#324456"/>
-<rect x="494" y="97" width="441" height="192" rx="14" fill="#111c29" stroke="#324456"/>
-<circle cx="130" cy="193" r="67" fill="none" stroke="#29384c" stroke-width="19"/>
-<circle class="wedge" cx="130" cy="193" r="67" pathLength="100" fill="none" stroke="#84f5d1" stroke-width="19" stroke-dasharray="75.673 24.327" stroke-dashoffset="0.000" transform="rotate(-90 130 193)"/>
-<circle class="wedge" cx="130" cy="193" r="67" pathLength="100" fill="none" stroke="#c5aeff" stroke-width="19" stroke-dasharray="21.827 78.173" stroke-dashoffset="-76.923" transform="rotate(-90 130 193)"/>
-<text x="130" y="201" fill="#eaf5f8" font-size="29" font-weight="750" font-family="IBM Plex Mono, Consolas, monospace" text-anchor="middle">52</text>
-<text x="226" y="156" fill="#eaf5f8" font-size="20" font-weight="750" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Data split</text>
-<text x="226" y="190" fill="#84f5d1" font-size="17" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">40 training examples</text>
-<text x="226" y="222" fill="#c5aeff" font-size="17" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">12 smoke cases</text>
-<circle cx="600" cy="193" r="67" fill="none" stroke="#29384c" stroke-width="19"/>
-<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#84f5d1" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="0.000" transform="rotate(-90 600 193)"/>
-<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#99baff" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="-25.000" transform="rotate(-90 600 193)"/>
-<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#c5aeff" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="-50.000" transform="rotate(-90 600 193)"/>
-<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#f8ca87" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="-75.000" transform="rotate(-90 600 193)"/>
-<text x="600" y="201" fill="#eaf5f8" font-size="29" font-weight="750" font-family="IBM Plex Mono, Consolas, monospace" text-anchor="middle">40</text>
-<text x="697" y="143" fill="#eaf5f8" font-size="20" font-weight="750" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Training classes</text>
-<text x="697" y="175" fill="#84f5d1" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  Database</text>
-<text x="697" y="198" fill="#99baff" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  Frontend</text>
-<text x="697" y="221" fill="#c5aeff" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  Documentation</text>
-<text x="697" y="244" fill="#f8ca87" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  QA automation</text>
+<rect x="1" y="1" width="958" height="313" rx="20" fill="url(#background)" stroke="#394b4b"/>
+<text x="30" y="44" fill="#f5eee1" font-size="30" font-weight="720" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Model examples</text>
+<text x="30" y="71" fill="#b8c5c5" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Synthetic training data and smoke cases</text>
+<rect x="25" y="97" width="441" height="192" rx="14" fill="#172524" stroke="#394b4b"/>
+<rect x="494" y="97" width="441" height="192" rx="14" fill="#172524" stroke="#394b4b"/>
+<circle cx="130" cy="193" r="67" fill="none" stroke="#2c3a3c" stroke-width="19"/>
+<circle class="wedge" cx="130" cy="193" r="67" pathLength="100" fill="none" stroke="#8ed8c1" stroke-width="19" stroke-dasharray="75.673 24.327" stroke-dashoffset="0.000" transform="rotate(-90 130 193)"/>
+<circle class="wedge" cx="130" cy="193" r="67" pathLength="100" fill="none" stroke="#c8bedc" stroke-width="19" stroke-dasharray="21.827 78.173" stroke-dashoffset="-76.923" transform="rotate(-90 130 193)"/>
+<text x="130" y="201" fill="#f5eee1" font-size="29" font-weight="750" font-family="IBM Plex Mono, Consolas, monospace" text-anchor="middle">52</text>
+<text x="226" y="156" fill="#f5eee1" font-size="20" font-weight="750" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Data split</text>
+<text x="226" y="190" fill="#8ed8c1" font-size="17" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">40 training examples</text>
+<text x="226" y="222" fill="#c8bedc" font-size="17" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">12 smoke cases</text>
+<circle cx="600" cy="193" r="67" fill="none" stroke="#2c3a3c" stroke-width="19"/>
+<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#8ed8c1" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="0.000" transform="rotate(-90 600 193)"/>
+<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#b6c8e2" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="-25.000" transform="rotate(-90 600 193)"/>
+<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#c8bedc" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="-50.000" transform="rotate(-90 600 193)"/>
+<circle class="wedge" cx="600" cy="193" r="67" pathLength="100" fill="none" stroke="#e2ba82" stroke-width="19" stroke-dasharray="23.750 76.250" stroke-dashoffset="-75.000" transform="rotate(-90 600 193)"/>
+<text x="600" y="201" fill="#f5eee1" font-size="29" font-weight="750" font-family="IBM Plex Mono, Consolas, monospace" text-anchor="middle">40</text>
+<text x="697" y="143" fill="#f5eee1" font-size="20" font-weight="750" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Training classes</text>
+<text x="697" y="175" fill="#8ed8c1" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  Database</text>
+<text x="697" y="198" fill="#b6c8e2" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  Frontend</text>
+<text x="697" y="221" fill="#c8bedc" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  Documentation</text>
+<text x="697" y="244" fill="#e2ba82" font-size="16" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">10  QA automation</text>
 </svg>

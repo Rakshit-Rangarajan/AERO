@@ -7,7 +7,7 @@
 <p align="center">A local-first workspace for specialist conversations, searchable engineering documents, and a record of what happened along the way.</p>
 
 <p align="center">
-  <a href="#download">Download for Windows</a> · <a href="#demo">Watch the demo</a> · <a href="#architecture">Architecture</a> · <a href="#run-from-source">Run from source</a>
+  <a href="#download">Download for Windows</a> · <a href="#feature-demos">Feature demos</a> · <a href="#architecture">Architecture</a> · <a href="#run-from-source">Run from source</a>
 </p>
 
 ## Download
@@ -18,11 +18,81 @@
 
 Extract the whole archive and open **AERO.exe**. The ZIP includes the desktop app, Node.js runtime, and offline specialist model. The preview is built from the [bundled model branch](https://github.com/Rakshit-Rangarajan/AERO/tree/feature/bundled-agent-model). The source on `main` provides the local workspace foundation.
 
-## Demo
+## Feature demos
 
-https://github.com/user-attachments/assets/350bfb7e-3c04-40af-8a31-6936ec217221
+Each clip shows one workflow in the Windows portable preview. The footage uses a fictional project, sample files, and the local development adapter.
 
-[Download the 22-second captioned MP4](docs/aero/media/aero-offline-demo.mp4?raw=true). The walkthrough uses a fictional release checklist and shows specialist selection and keyword search in a fresh local workspace.
+<details open>
+<summary><strong>Offline specialist suggestions</strong></summary>
+
+Type a documentation draft. AERO suggests Calliope on-device and preserves the unsent draft when you choose her.
+
+https://github.com/user-attachments/assets/3054f50f-c6ad-488b-9e59-2ea6e51d5ea2
+
+</details>
+
+<details>
+<summary><strong>Sessions and work items</strong></summary>
+
+Create a work-item session and find it in the local work-item list.
+
+https://github.com/user-attachments/assets/ffa2457b-1491-43a7-aaee-a6abf38a0d81
+
+</details>
+
+<details>
+<summary><strong>Specialist directory and group chat</strong></summary>
+
+Open the agent directory and create a group with Calliope and Athena.
+
+https://github.com/user-attachments/assets/d4d4980f-e38c-43ee-9967-838bafa1af85
+
+</details>
+
+<details>
+<summary><strong>Specialist chat</strong></summary>
+
+Choose a specialist, send a sample request, and see the labeled reply from the local development adapter.
+
+https://github.com/user-attachments/assets/0bbb192f-2e76-4908-b6cf-43f702090c57
+
+</details>
+
+<details>
+<summary><strong>Document intake and keyword search</strong></summary>
+
+Import a fictional Markdown runbook and locate the matching line with local keyword search.
+
+https://github.com/user-attachments/assets/627f88a5-f935-4ae1-b642-ac20fd0094d9
+
+</details>
+
+<details>
+<summary><strong>Plans and milestones</strong></summary>
+
+Create a release plan with an owner and target dates, then inspect its saved details.
+
+https://github.com/user-attachments/assets/173e0d16-2537-4cea-b29e-247e40583e69
+
+</details>
+
+<details>
+<summary><strong>Audit activity</strong></summary>
+
+Find the recorded document-indexing event in the workspace activity feed.
+
+https://github.com/user-attachments/assets/9b163790-ecf7-402d-a3b2-d6e27af78e47
+
+</details>
+
+<details>
+<summary><strong>Workspace settings</strong></summary>
+
+Find the local knowledge and repository folder settings, plus the optional sign-in provider configuration.
+
+https://github.com/user-attachments/assets/091c6c02-2fec-4fbb-ae76-2eb6607833ff
+
+</details>
 
 ## Try the offline model
 
@@ -32,11 +102,19 @@ https://github.com/user-attachments/assets/350bfb7e-3c04-40af-8a31-6936ec217221
 
 The classifier runs inside the app before the draft is sent. It needs no API key, model download, GPU, or connection. Generated replies use a configured provider or the local development adapter.
 
-| Workflow | What it does |
+## Features at a glance
+
+| Area | Available in the local workspace |
 | --- | --- |
-| **Command center** | Start a conversation, choose a specialist, and retain session history locally. |
-| **Knowledge** | Import a document and find matching text with local keyword search. Semantic search is optional. |
-| **Activity** | Review recorded workspace events such as document indexing and message activity. |
+| **Command center and sessions** | Persistent General, work-item, direct-agent, and group conversations. Choose a specialist, browse prior sessions, and review their history. |
+| **Bundled specialist selector** | The portable preview can suggest documentation, QA automation, frontend, or database specialists from an unsent draft. The classifier can abstain when evidence is weak. |
+| **Agent replies and handoffs** | Agent profiles define their roles and reply styles. The local development adapter provides a labeled sample response. Optional providers generate replies and support contextual handoffs. |
+| **Knowledge** | Extract text from Markdown, TXT, JSON, CSV, DOCX, and PDFs with selectable text. SQLite keyword search works locally. Embedding-based search uses a configured provider and Qdrant. |
+| **Planning** | Save plans with an owner and dates, then organize phases and milestones. Planning records live in the workspace database. |
+| **Activity and tracing** | Review local audit events for sessions, document intake, and adapter activity. Optional Langfuse traces can include submitted prompts and generated replies. |
+| **Local configuration** | Choose knowledge and repository folder paths and configure optional model providers. Repository references are workspace metadata. |
+
+The **Repositories**, **Integrations**, **Reviews**, **Testing**, **Releases**, and **Environments** screens show additional engineering workflows. Availability depends on configuration and release stage. See [implementation status](docs/aero/IMPLEMENTATION_STATUS.md) for those boundaries, provider prerequisites, and planned work.
 
 <details>
 <summary><strong>See screenshots</strong></summary>
