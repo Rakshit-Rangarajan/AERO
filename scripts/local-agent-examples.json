@@ -1,0 +1,66 @@
+{
+  "training": {
+    "eng-db": [
+      "Review the SQL query plan and improve the database index.",
+      "Design a relational schema and a reversible migration.",
+      "Make this MySQL database migration safe to roll back.",
+      "The Postgres query is slow even with an index.",
+      "Choose columns for a composite index on this table.",
+      "Debug deadlocks in database transactions.",
+      "Compare SQLite and PostgreSQL for storing historical rows.",
+      "Change the table schema and migrate existing records.",
+      "Add a foreign key constraint without losing rows.",
+      "Explain why the database is performing a sequential scan."
+    ],
+    "eng-frontend": [
+      "Fix the CSS layout in this React component on mobile.",
+      "Improve keyboard navigation and accessibility in the browser.",
+      "Build a responsive React interface for this form.",
+      "The dropdown clips on smaller screens and the layout overflows.",
+      "Fix rendering and focus management in the modal.",
+      "Make the dashboard usable on a mobile viewport.",
+      "Improve the frontend state and rendering performance.",
+      "Investigate a React hydration error after changing the component.",
+      "Repair the button contrast and accessible label.",
+      "Align the CSS grid and update the navigation styles."
+    ],
+    "misc-docs": [
+      "Write a README with a quickstart and prerequisites.",
+      "Document the installation steps and example commands.",
+      "Draft a runbook for the support team.",
+      "Create clear release notes and a changelog for this version.",
+      "Improve the developer documentation and onboarding guide.",
+      "Turn these notes into a structured user manual.",
+      "Rewrite the API reference docs with an example.",
+      "Polish the Markdown setup guide and link to troubleshooting.",
+      "Create a handover document with operator instructions.",
+      "Edit the tutorial for clarity, headings and terminology."
+    ],
+    "qa-automation": [
+      "Write a Playwright test for the browser workflow.",
+      "Investigate flaky automated tests on continuous integration.",
+      "Add regression tests and assertions for edge cases.",
+      "Improve test coverage around failed form submissions.",
+      "Turn acceptance criteria into automated test scenarios.",
+      "Add integration tests with fixtures and mocks.",
+      "Create a smoke test suite for a clean installation.",
+      "Use test fixtures to reproduce this validation failure.",
+      "Repair the flaky end-to-end spec and stabilize assertions.",
+      "Design a verification matrix for positive and negative test cases."
+    ]
+  },
+  "evaluation": [
+    ["Which SQL index would fix this database query?", "eng-db"],
+    ["Plan a reversible SQLite schema change for existing rows.", "eng-db"],
+    ["This React modal has broken keyboard focus and CSS overflow.", "eng-frontend"],
+    ["Repair the responsive navigation on a narrow mobile viewport.", "eng-frontend"],
+    ["Draft installation documentation and a quickstart guide.", "misc-docs"],
+    ["Write Markdown release notes and update the changelog.", "misc-docs"],
+    ["Stabilize flaky Playwright tests by checking assertions.", "qa-automation"],
+    ["Add test fixtures and regression coverage for failed submissions.", "qa-automation"],
+    ["Tell me a joke about the moon.", null],
+    ["Hello", null],
+    ["index index index index", null],
+    ["", null]
+  ]
+}

@@ -33,6 +33,8 @@ import { ProviderCredentials } from "@/components/provider-credentials";
 
 import { DocumentsLibrary } from "@/components/documents-library";
 import { GroupChatDialog } from "@/components/group-chat-dialog";
+import { suggestLocalAgent } from "@/lib/local-agent-model.mjs";
+import localAgentWeights from "@/lib/local-agent-weights.json";
 
 type Message = { id: string; role: "user" | "assistant"; content: string; createdAt: string; agent?: string };
 type Session = { id: string; title: string; kind: string; agentId: string | null; updatedAt: string; lastMessage?: string | null };
@@ -126,6 +128,7 @@ export default function Home() {
   const [searching, setSearching] = useState(false);
   const [activityEvents, setActivityEvents] = useState<ActivityEvent[]>([]);
   const bottom = useRef<HTMLDivElement>(null);
+  const composer = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     const onHash = () => {
@@ -283,6 +286,10 @@ export default function Home() {
 
   if (!state) return <main className="loading"><img src="/logo.png" alt="AERO" className="brand-mark" style={{width: "32px", height: "32px", borderRadius: "8px", objectFit: "contain"}}/><span>Connecting to workspace</span></main>;
   const selectedAgent = agents.find(profile => profile.id === agentId);
+  const suggestedAgentId = nav === "Command center" && state.session.kind !== "agent"
+    ? suggestLocalAgent(localAgentWeights, draft)
+    : null;
+  const suggestedAgent = agents.find(profile => profile.id === suggestedAgentId && profile.id !== agentId);
   const initials = selectedAgent?.name.split(" ").map(part => part[0]).join("").slice(0, 2).toUpperCase() ?? "AI";
   const matchingAgents = agents.filter(profile => `${profile.name} ${profile.role} ${profile.persona}`.toLowerCase().includes(agentSearch.trim().toLowerCase()));
   const activeChatAgent = state.session.agentId ? agents.find(profile => profile.id === state.session.agentId) ?? selectedAgent : selectedAgent;
@@ -734,7 +741,24 @@ nav === "Development" ? <section className="panel"><DevelopmentDashboard /></sec
       ))}
     </div>
   )}
-</div><span className="composer-hint">Selected persona is applied to each reply</span><label className="attach-button" title="Upload a document"><input type="file" accept=".txt,.md,.json,.csv,.pdf,.docx" onChange={event => void analyzeUpload(event.target.files?.[0])}/><Plus size={16}/></label></div><textarea id="composer" value={draft} onChange={event => setDraft(event.target.value)} placeholder="Ask anything about your engineering work..." rows={2} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); void sendMessage(event); } }}/><div className="composer-bottom"><span><kbd>↵</kbd> to send <span className="hint-gap"/><kbd>⇧ ↵</kbd> for new line</span><button type="submit" className="send-button" disabled={busy || !draft.trim()} aria-label="Send message"><Send size={15}/></button></div></form>
+</div><span className="composer-hint">Selected persona is applied to each reply</span><label className="attach-button" title="Upload a document"><input type="file" accept=".txt,.md,.json,.csv,.pdf,.docx" onChange={event => void analyzeUpload(event.target.files?.[0])}/><Plus size={16}/></label></div><textarea id="composer" ref={composer} value={draft} onChange={event => setDraft(event.target.value)} placeholder="Ask anything about your engineering work..." rows={2} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); void sendMessage(event); } }}/>
+            {suggestedAgent && !busy && (
+              <div className="composer-suggestion">
+                <span><Sparkles size={14} aria-hidden="true"/> Offline suggestion</span>
+                <button
+                  type="button"
+                  aria-label={`Use suggested specialist ${suggestedAgent.name}`}
+                  onClick={() => {
+                    setAgentId(suggestedAgent.id);
+                    setAgentDropdownOpen(false);
+                    composer.current?.focus();
+                  }}
+                >
+                  Use {suggestedAgent.name}
+                </button>
+              </div>
+            )}
+            <div className="composer-bottom"><span><kbd>↵</kbd> to send <span className="hint-gap"/><kbd>⇧ ↵</kbd> for new line</span><button type="submit" className="send-button" disabled={busy || !draft.trim()} aria-label="Send message"><Send size={15}/></button></div></form>
         </section>
 
         <aside className="right-rail"><section className="panel agent-card"><div className="rail-heading"><h2>Agent desk</h2><button className="text-link" onClick={() => setNav("Agents")}>Directory <ArrowUpRight size={12}/></button></div><div className="current-agent"><div className="agent-large">{initials}</div><div className="agent-info"><strong>{selectedAgent ? selectedAgent.name : "Loading agent profiles"}</strong><span style={{display:"block",fontSize:"10px",color:"var(--muted)",marginTop:"2px"}}>{selectedAgent?.role}</span><span><i/> {selectedAgent ? "Chat profile ready" : "Waiting for profile registry"}</span></div><button className="icon-button" aria-label="Agent settings"><ChevronDown size={16}/></button></div><div className="agent-details"><div><span>MODEL ROUTING</span><strong>{state.provider === "local" ? "Local development" : "Configured provider"}</strong></div><div><span>RESPONSE SIGNATURE</span><strong>{selectedAgent?.signature ?? "Loading profile"}</strong></div><div><span>PERMISSIONS</span><strong><ShieldCheck size={13}/> Session chat only</strong></div><div><span>CONTEXT</span><strong><span className="context-dot"/> Current message only</strong></div></div><div className="agent-note"><Sparkles size={14}/><span>{selectedAgent?.persona ?? "Agent profile details are loading."}</span></div></section>

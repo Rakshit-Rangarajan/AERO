@@ -1239,3 +1239,39 @@ THEME OVERRIDES FOR FULL APP COVERAGE
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(140, 153, 148, 0.4);
 }
+
+.composer-suggestion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 2px 0 8px;
+}
+
+.composer-suggestion > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #a6c5b7;
+  font-size: 12px;
+}
+
+.composer-suggestion > button {
+  min-height: 32px;
+  padding: 4px 11px;
+  border: 1px solid #4b866e;
+  border-radius: 9px;
+  background: #1a3028;
+  color: #c2f7dd;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.composer-suggestion > button:hover {
+  background: #254437;
+}
+
+.composer-suggestion > button:focus-visible {
+  outline: 2px solid #b2f2d5;
+  outline-offset: 2px;
+}
