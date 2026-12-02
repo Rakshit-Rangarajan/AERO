@@ -60,4 +60,6 @@ try {
 
 $installer = Join-Path $root "dist\installer\AERO-Setup-0.1.0-x64.exe"
 if (!(Test-Path $installer)) { throw "The Windows installer was not created at $installer." }
+$serverDependencies = Join-Path $root "dist\installer\win-unpacked\resources\aero-server\node_modules\next\package.json"
+if (!(Test-Path $serverDependencies)) { throw "The Windows package is missing the standalone Next.js dependencies." }
 Write-Output "Created self-contained Windows installer: $installer"
