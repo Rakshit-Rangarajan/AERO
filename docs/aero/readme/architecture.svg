@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
+<title id="title">AERO local architecture</title><desc id="description">Electron hosts the browser UI. The browser uses the loopback Next.js API and a preview-only offline classifier. SQLite stores local data. Optional provider, Qdrant and tracing services sit outside the built-in path.</desc>
+<defs><linearGradient id="background" x2="100%" y2="100%"><stop stop-color="#111a28"/><stop offset="1" stop-color="#09131e"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#6e9cab" stroke-opacity=".12" fill="none"/></pattern></defs>
+<style>.signal{stroke-dasharray:5 12;animation:flow 5s linear infinite}@keyframes flow{to{stroke-dashoffset:-85}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}</style>
+<rect x="1" y="1" width="958" height="358" rx="20" fill="url(#background)" stroke="#324456"/>
+<text x="30" y="47" fill="#eaf5f8" font-size="30" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Local architecture</text>
+<text x="30" y="76" fill="#acbbcd" font-size="17" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Desktop preview and source runtime</text>
+<path d="M214 202H270M464 202H520" fill="none" stroke="#84f5d1" stroke-width="2" class="signal"/>
+<path d="M710 200H766" fill="none" stroke="#84f5d1" stroke-width="2" class="signal"/>
+<path d="M616 164V121H766M616 240V289H766" fill="none" stroke="#c5aeff" stroke-width="2" class="signal"/>
+<rect x="25" y="163" width="189" height="76" rx="14" fill="#111c29" stroke="#324456"/>
+<text x="38" y="187" fill="#99baff" font-size="20" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Electron</text>
+<text x="38" y="208" fill="#acbbcd" font-size="14" font-weight="500" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Windows wrapper</text>
+<rect x="270" y="163" width="194" height="76" rx="14" fill="#111c29" stroke="#324456"/>
+<text x="283" y="187" fill="#84f5d1" font-size="20" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Browser UI</text>
+<text x="283" y="208" fill="#acbbcd" font-size="14" font-weight="500" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Command center</text>
+<rect x="520" y="163" width="190" height="76" rx="14" fill="#111c29" stroke="#324456"/>
+<text x="533" y="187" fill="#99baff" font-size="20" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Next.js</text>
+<text x="533" y="208" fill="#acbbcd" font-size="14" font-weight="500" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Loopback API</text>
+<rect x="766" y="163" width="167" height="76" rx="14" fill="#111c29" stroke="#324456"/>
+<text x="779" y="187" fill="#84f5d1" font-size="20" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">SQLite</text>
+<text x="779" y="208" fill="#acbbcd" font-size="14" font-weight="500" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Sessions and docs</text>
+<rect x="766" y="90" width="167" height="53" rx="14" fill="#111c29" stroke="#324456"/>
+<text x="779" y="114" fill="#c5aeff" font-size="20" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Provider</text>
+<text x="779" y="135" fill="#acbbcd" font-size="14" font-weight="500" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Chat / embeddings</text>
+<rect x="766" y="253" width="167" height="73" rx="14" fill="#111c29" stroke="#324456"/>
+<text x="779" y="277" fill="#f8ca87" font-size="20" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Qdrant / traces</text>
+<text x="779" y="298" fill="#acbbcd" font-size="14" font-weight="500" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Optional services</text>
+<rect x="270" y="259" width="194" height="64" rx="14" fill="#111c29" stroke="#324456"/>
+<text x="282" y="284" fill="#84f5d1" font-size="17" font-weight="700" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Bundled classifier</text>
+<text x="282" y="306" fill="#acbbcd" font-size="14" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Preview · browser only</text>
+<path d="M366 239V259" fill="none" stroke="#84f5d1" stroke-width="2" class="signal"/>
+<text x="31" y="334" fill="#acbbcd" font-size="14" font-weight="600" font-family="Space Grotesk, Segoe UI, system-ui, sans-serif" text-anchor="start">Optional services require separate configuration.</text>
+</svg>
